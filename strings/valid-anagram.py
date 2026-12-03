@@ -17,7 +17,7 @@ class Solution:
             return False
         return True
 
-# Time Complexity: O(n)
+# Time Complexity: O(n²)
 # Space Complexity: O(n)
 # Approach: Hash Map / Set lookup storing frequencies or previous values for O(1) average-time queries.
 # Tags: hashing, optimized
