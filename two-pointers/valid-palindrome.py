@@ -16,8 +16,3 @@ class Solution:
             right -= 1
         
         return val == value
-
-# Time Complexity: O(n)
-# Space Complexity: O(1)
-# Approach: Two Pointers technique traversing from boundaries inward to find matching conditions in linear time.
-# Tags: two-pointer, binary-search, optimized
